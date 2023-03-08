@@ -1,0 +1,5 @@
+💥Ground Rules
+---
+
+● ✅ [커밋컨벤션](https://github.com/parkilbeom/Monstera/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98-(Commit-Convention)) <br/>
+● ✅ [코드컨벤션](https://github.com/parkilbeom/Monstera/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-(Code-Convention))
