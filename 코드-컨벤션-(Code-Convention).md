@@ -1,6 +1,12 @@
 📌 Naming Convention
 ---
 
+✅ prettier 사용 ○
+✅ 들여쓰기 2개
+✅ 클래스명은 카멜케이스 또는 BEM 방식 사용
+✅ **reset.css 로 css 초기화** 후 스타일링 합니다.
+✅ 함수형 컴포넌트 사용
+
 
 **Comment**
 
