@@ -18,3 +18,11 @@
 
 주석을 최대한 안쓰게끔 코드를 작성해주세요!
 ```
+
+분류가 될만한 부분은 줄 주석으로 나눠주세요. (하단 확장을 설치해주세요)
+
+[[Comment Divider - Visual Studio Marketplace]](https://marketplace.visualstudio.com/items?itemName=stackbreak.comment-divider)
+
+![image](https://user-images.githubusercontent.com/108967196/224225290-941c2b3c-ce0a-4b32-b800-9dca4b2806c9.png)
+
+
