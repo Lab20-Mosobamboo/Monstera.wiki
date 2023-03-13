@@ -1,10 +1,10 @@
 📌 Naming Convention
 ---
 
-✅ prettier 사용 ○ <br/><br/>
-✅ 들여쓰기 2개<br/><br/>
-✅ 클래스명은 카멜케이스 또는 BEM 방식 사용<br/><br/>
-✅ **reset.css 로 css 초기화** 후 스타일링 합니다.<br/><br/>
+✅ prettier 사용 ○ <br/>
+✅ 들여쓰기 2개<br/>
+✅ 클래스명은 카멜케이스 또는 BEM 방식 사용<br/>
+✅ **reset.css 로 css 초기화** 후 스타일링 합니다.<br/>
 ✅ 함수형 컴포넌트 사용<br/><br/><br/>
 
 
