@@ -1,6 +1,5 @@
 📌 Naming Convention
 ---
-✅
 
 
 **1. prettier 사용 ○ <br/>**<br/>
