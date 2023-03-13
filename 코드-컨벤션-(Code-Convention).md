@@ -5,11 +5,10 @@
 
 **1. prettier 사용 ○ <br/>**<br/>
 **2. 들여쓰기 2개<br/>** <br/>
-**3. 클래스명은 카멜케이스 또는 BEM 방식 사용<br/>**<br/>
-**4. **reset.css 로 css 초기화** 후 스타일링 합니다.<br/>**<br/>
-**5. 함수형 컴포넌트 사용<br/>**<br/>
+**3. **reset.css 로 css 초기화** 후 스타일링 합니다.<br/>**<br/>
+**4. 함수형 컴포넌트 사용<br/>**<br/>
 
-**6. components 이름은 Pascal case로 작성한다.** <br/>
+**5. components 이름은 Pascal case로 작성한다.** <br/>
  
 > *pascal case : 첫 단어를 대문자로 시작하는 표기법* 
 ```
@@ -17,7 +16,7 @@ Header.js Footer.jsx MainBanner.js BlogList.jsx
 ```
 <br/>
 
-**7. Non-components 이름은 Camel case로 작성한다**. <br/>
+**6. Non-components 이름은 Camel case로 작성한다**. <br/>
 
 > *Camel case : 띄어쓰기 대신 대문자로 단어를 구분하는 표기 방식* )
 ```
@@ -25,13 +24,13 @@ myUtilityFile.js cookieHelper.js fetchApi.js
 ```
 <br/>
 
-**8. Unit test 파일명은 대상 파일명과 동일하게 작성해라**. <br/>
+**7. Unit test 파일명은 대상 파일명과 동일하게 작성해라**. <br/>
 ```
 MainBanner.js MainBanner.test.js BlogList.js BlogList.test.js
 ```
 <br/>
 
-**9. 속성명은 Camel case로 작성해라.**. <br/>
+**8. 속성명은 Camel case로 작성해라.**. <br/>
 ```
 className
 <div className=""></div>
@@ -41,7 +40,7 @@ onClick, onSubmit
 ```
 <br/>
 
-**10. inline 스타일은 Camel case로 작성해라.**. <br/>
+**9. inline 스타일은 Camel case로 작성해라.**. <br/>
 ```
 <div style={{ fontSize: '1rem', fontWeight: '700' }}></div>
 ```
