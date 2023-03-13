@@ -1,7 +1,8 @@
 📌 Description
 ---
 
-● 영어로 작성합니다 (예시 : [feat] first commit)
+● 영어로 작성합니다 <br/>
+● 예시 : [feat] first commit  <br/> <br/>
 
 
 
