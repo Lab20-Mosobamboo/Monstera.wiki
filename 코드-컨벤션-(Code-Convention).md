@@ -15,6 +15,7 @@
 ```
 Header.js Footer.jsx MainBanner.js BlogList.jsx
 ```
+<br/>
 
 **7. Non-components 이름은 Camel case로 작성한다**. <br/>
 
@@ -22,12 +23,13 @@ Header.js Footer.jsx MainBanner.js BlogList.jsx
 ```
 myUtilityFile.js cookieHelper.js fetchApi.js
 ```
-
+<br/>
 
 **8. Unit test 파일명은 대상 파일명과 동일하게 작성해라**. <br/>
 ```
 MainBanner.js MainBanner.test.js BlogList.js BlogList.test.js
 ```
+<br/>
 
 **9. 속성명은 Camel case로 작성해라.**. <br/>
 ```
@@ -37,11 +39,11 @@ className
 onClick, onSubmit
 <div onClick="{}" onSubmit="{}"></div>
 ```
+<br/>
 
 **10. inline 스타일은 Camel case로 작성해라.**. <br/>
 ```
 <div style={{ fontSize: '1rem', fontWeight: '700' }}></div>
-
 ```
 ***
 
@@ -64,7 +66,7 @@ func?.(args);
 
 **4. props는 읽기 전용으로 사용하며, 직접 수정하지 않는다.**
 
-<br/><br/><br/>
+<br/><br/>
 
 📌 ARCHITECTURE & CLEAN CODE
 ---
@@ -80,8 +82,7 @@ func?.(args);
 **5. 반복되어 import되는 이름을 줄이기 위해 각 폴더에 index.js 파일을 만든다.**
 
 
-<br/><br/><br/>
-
+<br/><br/>
 
 📌 ES6
 ---
@@ -95,6 +96,7 @@ func?.(args);
 
 **5. 직접 null을 체크하기 보다 optional chaining 연산자 (?.)를 사용한다.**
 
+<br/><br/>
 
 📌 TESTING
 ---
@@ -111,6 +113,8 @@ func?.(args);
 
 **6. 네트워크, 데이터 베이스와 직접 통신하지말고 가짜 함수를 사용한다.**
 
+<br/><br/>
+
 📌 CSS
 ---
 
@@ -118,6 +122,7 @@ func?.(args);
 
 **2. 명명 규칙을 지킨다. (네이밍 컨벤션 - bem, SUIT 등)**
 
+<br/><br/>
 
 📌 Comment
 ---
