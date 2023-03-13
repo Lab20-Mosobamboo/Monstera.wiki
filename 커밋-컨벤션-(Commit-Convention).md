@@ -1,6 +1,6 @@
 📌 [type] 종류
 ---
-● feat  :  새로운 기능을 추가할 경우 <br/>
+● ```feat```  :  새로운 기능을 추가할 경우 <br/>
 ● fix   : 버그를 고친 경우 <br/>
 ● design :   CSS 등 사용자 UI 디자인 변경 <br/>
 ● !BREAKING CHANGE :    커다란 API 변경의 경우 <br/>
