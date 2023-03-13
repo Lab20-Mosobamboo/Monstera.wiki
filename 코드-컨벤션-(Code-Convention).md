@@ -8,6 +8,29 @@
 ✅ 함수형 컴포넌트 사용<br/><br/><br/>
 
 
+
+
+📌 BUG AVOIDANCE
+---
+
+
+
+📌 ARCHITECTURE & CLEAN CODE
+---
+
+
+
+📌 ES6
+---
+
+
+📌 TESTING
+---
+
+📌 CSS
+---
+
+
 📌 Comment
 ---
 
