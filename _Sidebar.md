@@ -1,3 +1,12 @@
+🗓️ Agile Process
+---
+<details> 
+<summary>
+Daily Scrum 🌱</summary>
+<ul>
+<li><a href="">2023.03.10.금</a></li>
+
+
 💥Ground Rules
 ---
 
