@@ -7,6 +7,10 @@ Daily Scrum 🌱</summary>
 <li><a href="">2023.03.10.금</a></li>
 
 
+</ul>
+</details>
+
+
 💥Ground Rules
 ---
 
