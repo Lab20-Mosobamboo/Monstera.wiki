@@ -5,7 +5,7 @@
 Daily Scrum 🌱</summary>
 <ul>
 
-<li><a href="https://github.com/Lab20-Mosobamboo/Monstera.wiki.git">2023.03.10.금</a></li>
+<li><a href="https://github.com/Lab20-Mosobamboo/Monstera/wiki/2023.03.10-%EA%B8%88">2023.03.10.금</a></li>
 <li><a href="">2023.03.13.월</a></li>
 <li><a href="">2023.03.14.화</a></li>
 <li><a href="">2023.03.15.수</a></li>
