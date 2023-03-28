@@ -33,6 +33,6 @@ Daily Scrum 🌱</summary>
 ● ✅ [코드컨벤션](https://github.com/Lab20-Mosobamboo/Monstera/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-(Code-Convention))
 
 
-📃 Backlog
+📃Backlog
 ---
 <li><a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vTJfCePUFz47BZCItorBBTmNmVCnZrdC3DQ-ylhloQzp-jXyTsHtq7Vln-E58FYCe69O4xl6bWA5zlA/pubhtml">Backlog</a></li>
