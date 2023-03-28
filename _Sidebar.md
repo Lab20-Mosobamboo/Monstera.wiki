@@ -35,4 +35,4 @@ Daily Scrum 🌱</summary>
 
 📃Backlog
 ---
-<li><a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vTJfCePUFz47BZCItorBBTmNmVCnZrdC3DQ-ylhloQzp-jXyTsHtq7Vln-E58FYCe69O4xl6bWA5zlA/pubhtml">Backlog</a></li>
+<li><a href="https://docs.google.com/spreadsheets/d/e/2PACX-1vTJfCePUFz47BZCItorBBTmNmVCnZrdC3DQ-ylhloQzp-jXyTsHtq7Vln-E58FYCe69O4xl6bWA5zlA/pubhtml?gid=0&single=true">Backlog</a></li>
